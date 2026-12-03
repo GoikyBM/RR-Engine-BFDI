@@ -1,7 +1,8 @@
-![Logo Stroke](<img width="428" height="237" alt="image" src="https://github.com/user-attachments/assets/de7c7113-fe04-47a4-8bcf-5365683b98be" />)
+![Logo Stroke]<img width="428" height="237" alt="image" src="https://github.com/user-attachments/assets/5b20bca9-89e9-4847-9040-ba8e18fa81c6" />
 
 
-**This only includes files for compiling the Faz-Anim(BattleMation and Reel to BFDI) PC and VR builds of the RR Engine.**
+
+**This only includes files for compiling the Faz-Anim (BattleMation and Reel to BFDI) PC and VR builds of the RR Engine.**
 # Description
 The RR Engine is a Unity codebase for simulating and animating old animatronics, with various features to customize the viewing experience.
 
