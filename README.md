@@ -29,7 +29,12 @@ The RR Engine and its creator should be credited in any derivative works.
 
 # Plugins
 A set of plugins are required for building properly, and are not included within the public codebase.
-- [Open WAWV Parser](https://assetstore.unity.com/packages/tools/audio/open-wav-parser-90832#publisher)
+- [Open WAV Parser](https://assetstore.unity.com/packages/tools/audio/open-wav-parser-90832#publisher)
 - [Dynamic Bone ($20)](https://assetstore.unity.com/packages/tools/animation/dynamic-bone-16743#description) unfortunately for that you have to pay $20 dollars
 - [Off Screen Target Indicator](https://assetstore.unity.com/packages/tools/gui/off-screen-target-indicator-71799#publisher)
 - [Standalone File Browser](https://github.com/gkngkc/UnityStandaloneFileBrowser)
+- # Links (not plugins)
+- [BattleMation](https://gamejolt.com/games/battlemation/1076423)
+- [GoikyBM Games on Game Jolt](https://gamejolt.com/@GoikyBM)
+- [Reel to Real](https://archive.org/details/reel-to-real-last-build)
+- [RetroMation](https://gamejolt.com/games/RMofficial/750950)
